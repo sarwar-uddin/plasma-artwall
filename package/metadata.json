@@ -1,0 +1,14 @@
+{
+  "KPlugin": {
+    "Id": "com.github.sarwaruddin.artwall",
+    "Name": "Artwall",
+    "Description": "A public-domain painting from the Metropolitan Museum of Art, chosen by subject and changed on a schedule, with a museum-style caption.",
+    "Icon": "preferences-desktop-wallpaper",
+    "License": "GPL-2.0-or-later",
+    "Version": "1.0.0",
+    "Authors": [ { "Name": "Sarwar Uddin" } ],
+    "Website": "https://github.com/sarwar-uddin/plasma-artwall"
+  },
+  "KPackageStructure": "Plasma/Wallpaper",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
